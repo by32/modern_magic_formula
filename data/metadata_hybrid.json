@@ -1,13 +1,13 @@
 {
-  "run_date": "2026-12-14T06:43:21.565602",
-  "analysis_date": "2026-12-14T06:30:11.736879",
-  "total_stocks": 786,
+  "run_date": "2026-12-21T06:35:00.073655",
+  "analysis_date": "2026-12-21T06:22:55.075452",
+  "total_stocks": 713,
   "russell_1000_stocks": 1016,
-  "successful_fetches": 786,
-  "processing_time_seconds": 789.828729,
+  "successful_fetches": 713,
+  "processing_time_seconds": 724.998206,
   "data_sources": {
-    "sec_edgar_coverage": "786/786 (100.0%)",
-    "yahoo_finance_coverage": "786/786 (100.0%)",
+    "sec_edgar_coverage": "713/713 (100.0%)",
+    "yahoo_finance_coverage": "713/713 (100.0%)",
     "hybrid_approach": true,
     "point_in_time_accuracy": true
   },
