@@ -7,7 +7,7 @@
 | Metric | Value | Status |
 |--------|-------|--------|
 | Quality Score | 100.0% | ✅ |
-| Stock Count | 713 | ✅ |
+| Stock Count | 498 | ✅ |
 | Data Age | 0 days | ✅ |
 | Anomalies | 0 | ✅ |
 | Alerts | 0 | ✅ |
@@ -18,9 +18,9 @@
 | Metric | Value |
 |--------|-------|
 | Quality Score | 100.0% |
-| Stock Count | 713 |
+| Stock Count | 498 |
 | Data Age | 0 days |
-| Last Updated | 2026-12-27 12:06 UTC |
+| Last Updated | 2026-12-28 12:07 UTC |
 
 ## 🎯 Recommendations
 
@@ -28,4 +28,4 @@
 
 
 ---
-*Last updated: 2026-12-27 12:06 UTC | [View Streamlit App](https://modernmagicformula.streamlit.app)*
+*Last updated: 2026-12-28 12:07 UTC | [View Streamlit App](https://modernmagicformula.streamlit.app)*
